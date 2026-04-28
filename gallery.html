@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coffee Shopfi Gallery - Browse photos of our coffee, café interior, and ambiance in Gulshan-e-Iqbal, Karachi.">
+    <title>Gallery | Coffee Shopfi - Photo Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-coffee"></i> Coffee Shopfi
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Gallery</h1>
+            <p>A glimpse into our world of coffee</p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filter reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=600&h=600&fit=crop" alt="Latte Art">
+                    <div class="gallery-overlay">
+                        <h3>Perfect Latte Art</h3>
+                        <p>Crafted with precision</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=600&fit=crop" alt="Cozy Interior">
+                    <div class="gallery-overlay">
+                        <h3>Cozy Corner</h3>
+                        <p>Perfect spot to relax</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=600&fit=crop" alt="Espresso">
+                    <div class="gallery-overlay">
+                        <h3>Fresh Espresso</h3>
+                        <p>Rich and bold</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&h=600&fit=crop" alt="Croissant">
+                    <div class="gallery-overlay">
+                        <h3>Fresh Pastries</h3>
+                        <p>Baked daily</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=600&fit=crop" alt="Cold Brew">
+                    <div class="gallery-overlay">
+                        <h3>Cold Brew</h3>
+                        <p>Refreshing and smooth</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&h=600&fit=crop" alt="Coffee Shop Ambiance">
+                    <div class="gallery-overlay">
+                        <h3>Warm Ambiance</h3>
+                        <p>Home away from home</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&h=600&fit=crop" alt="Cake">
+                    <div class="gallery-overlay">
+                        <h3>Delicious Cakes</h3>
+                        <p>Sweet treats</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&h=600&fit=crop" alt="Cappuccino">
+                    <div class="gallery-overlay">
+                        <h3>Cappuccino</h3>
+                        <p>Perfectly balanced</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&h=600&fit=crop" alt="Seating Area">
+                    <div class="gallery-overlay">
+                        <h3>Comfortable Seating</h3>
+                        <p>Space to work or relax</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&h=600&fit=crop" alt="Cookies">
+                    <div class="gallery-overlay">
+                        <h3>Fresh Cookies</h3>
+                        <p>Baked to perfection</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=600&h=600&fit=crop" alt="Coffee Beans">
+                    <div class="gallery-overlay">
+                        <h3>Premium Beans</h3>
+                        <p>Sourced with care</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600&h=600&fit=crop" alt="Coffee Shop Front">
+                    <div class="gallery-overlay">
+                        <h3>Welcome</h3>
+                        <p>Come visit us</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-coffee"></i> Coffee Shopfi</h3>
+                    <p>Brewing happiness since day one. Your neighborhood coffee destination in Karachi.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Shop # A 24, Block B2, National Complex, Main Rashid Minhas Rd, Block 10-A Gulshan-e-Iqbal, Karachi, 75500, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> 0331 3696335</li>
+                        <li><i class="fas fa-clock"></i> Open Daily: 8:00 AM - 10:00 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Find Us</h4>
+                    <a href="https://maps.app.goo.gl/QdT3NwDS6jwEvEnu5" target="_blank" class="map-link">
+                        <i class="fas fa-map-marked-alt"></i> View on Google Maps
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Coffee Shopfi. All rights reserved. | Made with <i class="fas fa-heart"></i> in Karachi</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

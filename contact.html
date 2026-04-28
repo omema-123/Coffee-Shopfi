@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Coffee Shopfi - Visit us in Gulshan-e-Iqbal, Karachi. Find us at National Complex or send us a message.">
+    <title>Contact Us | Coffee Shopfi - Visit Our Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-coffee"></i> Coffee Shopfi
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper-compact">
+                <!-- Left Side - Contact Info -->
+                <div class="contact-info-side reveal">
+                    <h2>Get In Touch</h2>
+                    <p class="lead">Visit us or send a message</p>
+                    
+                    <div class="info-item-compact">
+                        <div class="info-icon-compact">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content-compact">
+                            <h3>Address</h3>
+                            <p>Shop # A 24, Block B2, National Complex<br>Gulshan-e-Iqbal, Karachi</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item-compact">
+                        <div class="info-icon-compact">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content-compact">
+                            <h3>Phone</h3>
+                            <p><a href="tel:03313696335">0331 3696335</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item-compact">
+                        <div class="info-icon-compact">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content-compact">
+                            <h3>Hours</h3>
+                            <p>Daily: 8:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item-compact">
+                        <div class="info-icon-compact">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content-compact">
+                            <h3>Email</h3>
+                            <p><a href="mailto:info@coffeeshopfi.com">info@coffeeshopfi.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="map-container-compact">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.1234567890123!2d67.0822!3d24.9207!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDU1JzE0LjUiTiA2N8KwMDQnNTUuOSJF!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s" 
+                            width="100%" 
+                            height="250" 
+                            style="border:0; border-radius: 10px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                        <a href="https://maps.app.goo.gl/QdT3NwDS6jwEvEnu5" target="_blank" class="map-link-btn-compact">
+                            <i class="fas fa-directions"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side - Compact Form -->
+                <div class="contact-form-side reveal">
+                    <h2>Send Message</h2>
+                    <form class="contact-form-compact" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group-compact">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Your name">
+                            </div>
+                            <div class="form-group-compact">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="03XX XXXXXXX">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group-compact">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com">
+                            </div>
+                            <div class="form-group-compact">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject">
+                                    <option value="general">General Inquiry</option>
+                                    <option value="reservation">Reservation</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group-compact full-width">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="How can we help you?"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-coffee"></i> Coffee Shopfi</h3>
+                    <p>Brewing happiness since day one. Your neighborhood coffee destination in Karachi.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Shop # A 24, Block B2, National Complex, Main Rashid Minhas Rd, Block 10-A Gulshan-e-Iqbal, Karachi, 75500, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> 0331 3696335</li>
+                        <li><i class="fas fa-clock"></i> Open Daily: 8:00 AM - 10:00 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Find Us</h4>
+                    <a href="https://maps.app.goo.gl/QdT3NwDS6jwEvEnu5" target="_blank" class="map-link">
+                        <i class="fas fa-map-marked-alt"></i> View on Google Maps
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Coffee Shopfi. All rights reserved. | Made with <i class="fas fa-heart"></i> in Karachi</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
